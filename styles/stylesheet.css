@@ -1,3 +1,66 @@
+
+.eb-garamond-body {
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.page-layout {
+    display: flex;
+
+}
+
 body {
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+    padding: 1em
+}
+
+#nav-container {
+    flex-direction: column;
+}
+
+ul.no-bullets {
+    list-style-type: none; /* Remove bullets */
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margins */
+    font-size: 24px;
+  }
+
+ul.film-list {
+    list-style-type: none; /* Remove bullets */
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #76767C;
+}
+
+#header-image {
+    padding: 20px;
+    padding-left: 0px;
+}
+
+#header-text {
+    display: inline-block;
+    vertical-align: middle;
+    font-family: "Footlight MT";
+    font-size: 40px;
+}
+
+@font-face {
+    font-family: "Footlight MT";
+    src: url('../FTLTLT.TTF')
+}
+
+.page-content {
+    justify-content: center;
+    max-width: 30%;
+    margin-top: 75px
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: black
 }
