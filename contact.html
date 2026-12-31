@@ -7,6 +7,23 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
         </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const emailLink = document.getElementById("protected-email");
+
+            if (emailLink) {
+            emailLink.addEventListener("click", function (event) {
+                if (this.getAttribute("href") === "#") {
+                event.preventDefault();
+                const encoded = this.getAttribute("data-encoded");
+                const decodedEmail = atob(encoded);
+                this.textContent = decodedEmail;
+                this.setAttribute("href", `mailto:${decodedEmail}`);
+                }
+            });
+            }
+        });
+    </script>
 </head>
 <body class="eb-garamond-body">
     <div class="page-layout">
@@ -26,7 +43,8 @@
             </nav>
         </div> 
         <div class="page-content">
-            <p>jfstudioworks at gmail.com</p>
+            <p>We can be reached by email at <a id="protected-email" href="#" data-encoded="cHJvZHVjdGlvbkBqZnN0dWRpby53b3Jrcw==">Click to reveal email</a>.
+            </p>
         </div>
     </div>
 </body>
